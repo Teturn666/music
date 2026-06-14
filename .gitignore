@@ -1,0 +1,28 @@
+# 编译产物
+*.apk
+*.ap_
+*.aab
+/build/
+*/build/
+
+# Gradle缓存（保留gradle/目录本身，用来统一团队Gradle版本）
+.gradle/
+
+# 本地配置（包含SDK路径，绝对不能提交）
+local.properties
+
+# Android Studio/IntelliJ个人配置
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Kotlin编译缓存
+.kotlin/
+
+# 日志/临时文件
+*.log
+captures/
+
+# macOS系统文件
+.DS_Store
